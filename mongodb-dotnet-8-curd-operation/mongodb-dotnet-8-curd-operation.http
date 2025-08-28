@@ -1,0 +1,6 @@
+@mongodb_dotnet_8_curd_operation_HostAddress = http://localhost:5162
+
+GET {{mongodb_dotnet_8_curd_operation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
